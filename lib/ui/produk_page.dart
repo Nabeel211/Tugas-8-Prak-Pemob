@@ -16,7 +16,7 @@ class _ProdukPageState extends State<ProdukPage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'List Produk Fathan',
+          'List Produk Daan',
           style: TextStyle(color: Colors.white),
         ),
         backgroundColor: Colors.blue,
@@ -52,24 +52,24 @@ class _ProdukPageState extends State<ProdukPage> {
             produk: Produk(
               id: '1',
               kodeProduk: 'A001',
-              namaProduk: 'Kamera',
-              hargaProduk: 5000000,
+              namaProduk: 'Rumah',
+              hargaProduk: 5000000000,
             ),
           ),
           ItemProduk(
             produk: Produk(
               id: '2',
               kodeProduk: 'A002',
-              namaProduk: 'Kulkas',
-              hargaProduk: 2500000,
+              namaProduk: 'Pintu',
+              hargaProduk: 3000000,
             ),
           ),
           ItemProduk(
             produk: Produk(
               id: '3',
               kodeProduk: 'A003',
-              namaProduk: 'Mesin Cuci',
-              hargaProduk: 2000000,
+              namaProduk: 'Lemari',
+              hargaProduk: 5000000,
             ),
           ),
         ],

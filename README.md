@@ -1,7 +1,7 @@
 # Data Diri
 
-Nama        : Aditya Fathan Naufaldi<br>
-NIM         : H1D023076<br>
+Nama        : Daan Nabil<br>
+NIM         : H1D023100<br>
 Shift Lama  : F<br>
 Shift Baru  : B
 

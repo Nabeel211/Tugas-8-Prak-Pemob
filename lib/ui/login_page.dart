@@ -18,7 +18,7 @@ class _LoginPageState extends State<LoginPage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'Login Fathan',
+          'Login Daan',
           style: TextStyle(color: Colors.white),
         ),
         backgroundColor: Colors.blue,
